@@ -6,7 +6,7 @@
     <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'" />
     <meta name="referrer" content="no-referrer" />
     <title>Pixel Games</title>
-    <meta name="description" content="Free, ad-free games for children, made by a dad. No ads, no in-app purchases, no data collected." />
+    <meta name="description" content="Free, ad-free games made for children by a dad. No ads, no in-app purchases, no data collected. Some can be customised with AI." />
     <link rel="icon" href="images/favicon-32.png" sizes="32x32" />
     <link rel="apple-touch-icon" href="images/apple-touch-icon.png" />
     <style>
@@ -80,8 +80,8 @@
       .promises li {
         border: 2px solid var(--good);
         color: var(--good);
-        padding: 4px 10px;
-        font-size: 0.9em;
+        padding: 6px 12px;
+        font-size: 1em;
         font-weight: 600;
       }
       .game {
@@ -121,6 +121,44 @@
       .soon {
         color: var(--muted);
       }
+      .badge {
+        display: inline-block;
+        background: var(--accent);
+        color: var(--bg);
+        font-size: 0.8em;
+        font-weight: 700;
+        padding: 2px 8px;
+        margin-bottom: 8px;
+      }
+      .ai {
+        background: var(--card);
+        border: 2px solid var(--accent);
+        padding: 16px 20px;
+      }
+      .ai p {
+        margin: 0 0 10px;
+      }
+      .ai p:last-child {
+        margin-bottom: 0;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr));
+        gap: 16px;
+        margin-top: 16px;
+      }
+      .game .art {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 120px;
+        font-size: 64px;
+        border-bottom: 2px solid var(--line);
+      }
+      .dino { background: #a7f070; }
+      .tiles { background: #b13e53; }
+      .dust { background: #29366f; }
+      .chess { background: #94b0c2; }
       .more {
         border: 2px dashed var(--line);
         padding: 16px 20px;
@@ -148,19 +186,27 @@
   <body>
     <main>
       <h1>Pixel Games</h1>
-      <p class="intro">I'm a dad who makes games for my own children and for yours. Every game here is made to be safe and right for their age, and stays that way.</p>
+      <p class="intro">I'm a dad who makes games for my own children and for yours. Every game here is <strong>free</strong>, has <strong>no ads</strong>, and is made to be <strong>right for children</strong>: nothing scary, rude or tricky, and nothing that asks them for money.</p>
       <ul class="promises">
+        <li>100% free</li>
         <li>No ads, ever</li>
+        <li>Made for kids</li>
         <li>No in-app purchases</li>
-        <li>No accounts</li>
         <li>No data collected</li>
       </ul>
+
+      <h2>Make your own version with AI</h2>
+      <div class="ai">
+        <p>Some of my games can be changed by your family. Describe a new tower, a funny enemy or a whole new map in plain words to an AI helper such as Claude, and it turns your idea into your own version of the game, which you can play and share with a link.</p>
+        <p><strong>Available now in Pixel Tower Defence</strong>: press <strong>MY VERSION</strong> on its title screen to start. More games will follow.</p>
+      </div>
 
       <h2>Games</h2>
 
       <article class="game">
         <img src="images/pixel-tower-defence.png" width="1024" height="500" alt="Pixel Tower Defence: towers beside a winding road" />
         <div class="body">
+          <span class="badge">Make your own version with AI</span>
           <h3>Pixel Tower Defence</h3>
           <p>Build towers beside the road and stop waves of cartoon monsters before they reach your castle. Draw your own levels in the Creator and share them as short codes. Plays offline.</p>
           <div class="links">
@@ -170,6 +216,41 @@
           </div>
         </div>
       </article>
+
+      <div class="grid">
+        <article class="game">
+          <div class="art dino" aria-hidden="true">🦕</div>
+          <div class="body">
+            <h3>Pip's Leaf Quest</h3>
+            <p>Help Pip the little dinosaur explore, eat leaves and grow strong. No enemies and no losing, just exploring. Great for the youngest players.</p>
+            <div class="links"><a href="https://jpashami.github.io/dino-leaf-quest/">Play in your browser</a></div>
+          </div>
+        </article>
+        <article class="game">
+          <div class="art tiles" aria-hidden="true">🎹</div>
+          <div class="body">
+            <h3>Magic Tiles Kids</h3>
+            <p>Tap the colourful tiles in time to play songs like Twinkle Twinkle and Jingle Bells. Pick a speed from super slow to super fast.</p>
+            <div class="links"><a href="https://jpashami.github.io/magic-tiles-kids/">Play in your browser</a></div>
+          </div>
+        </article>
+        <article class="game">
+          <div class="art dust" aria-hidden="true">🤖</div>
+          <div class="body">
+            <h3>Dustbot Dash</h3>
+            <p>A maze chase in a museum at night. You're a little robot vacuum: clean up every dust bunny and stay away from the dinosaurs that woke up.</p>
+            <div class="links"><a href="https://jpashami.github.io/dustbot-dash/">Play in your browser</a></div>
+          </div>
+        </article>
+        <article class="game">
+          <div class="art chess" aria-hidden="true">♞</div>
+          <div class="body">
+            <h3>Warboard Chess</h3>
+            <p>Real chess where the pieces come alive: every soldier marches to its square, and every capture is a cartoon duel. A fun way to learn chess.</p>
+            <div class="links"><a href="https://jpashami.github.io/warboard-chess/">Play in 2D</a><a href="https://jpashami.github.io/warboard-chess/3d/">Play in 3D</a></div>
+          </div>
+        </article>
+      </div>
 
       <p class="more">More games are on the way.</p>
 
